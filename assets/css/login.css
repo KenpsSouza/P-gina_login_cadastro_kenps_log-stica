@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: url('../images/kenps_log.jpg') no-repeat center center fixed;
+    background: url('../images/kenps logs atualiz chuva.png') no-repeat center center fixed;
     background-size: cover;
     color: #fff;
 }
@@ -11,50 +11,76 @@ body {
     justify-content: flex-start;
     align-items: center;
     height: 100vh;
-    padding-left: 5%;
+    padding-left: 4%;
 }
 
 .form-container {
     background: rgba(0, 0, 0, 0.8);
-    padding: 20px;
+    padding: 20px 40px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
-    max-width: 400px;
+    max-width: 380px;
 }
 
 h1 {
     font-size: 24px;
     margin-bottom: 20px;
-    color: #00ffff;
+    color: #7FFFD4;
 }
 
 label {
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
-    color: #00ffff;
-}
+    color: #7FFFD4;
+    margin: 0px -10px;
+    }
 
 input {
-    width: 100%;
+    width: 100%; /* Mantém a largura igual à dos botões */
     padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid #555;
+    margin: 5px -10px; /* Espaçamento entre os campos */
+   
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Bordas mais suaves */
     border-radius: 5px;
-    background-color: #333;
+    background-color: rgba(51, 51, 51, 0.2); /* Mais transparência */
     color: #fff;
+    font-size: 16px;
 }
 
 button {
-    width: 100%;
-    padding: 10px;
-    background-color: #00ffff;
+    width: 100%; /* Mantém a largura igual aos inputs */
+    margin-top: 10px; /* Espaço acima do botão */
+    padding: 8px;
+    background-color: #7FFFD4;
     color: #000;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 16px; /* Ajusta o tamanho da fonte */
+    margin-bottom: 15px;
 }
 
 button:hover {
     background-color: #00cccc;
+}
+
+esqueci-senha {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 14px;
+}
+
+
+.login-com {
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 14px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.cadastro {
+    text-align: center; /* Centraliza o texto */
+    color: #fff;   
+    font-size: 14px;
 }
